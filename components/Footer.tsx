@@ -102,7 +102,7 @@ export default function Footer() {
         </div>
         <div>
           <p className="ft-k">Made with</p>
-          <p className="ft-v">Next.js, TypeScript and matter-js. Design language after <a href="https://mpranav.com" target="_blank" rel="noopener">M.Pranav</a>. Ping searches this site and never makes things up.</p>
+          <p className="ft-v">Next.js, TypeScript and matter-js. Ping searches this site and never makes things up.</p>
         </div>
       </div>
       <div className="ft-base">
